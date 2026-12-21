@@ -700,12 +700,13 @@ footer.sticky-bottom {
 
       .abbr {
         abbr {
-          display: inline-block;
-          height: 2rem;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          line-height: 1.2;
+          padding: 0.25rem 1rem;
           margin-bottom: 0.5rem;
           background-color: var(--global-theme-color);
-          padding-left: 1rem;
-          padding-right: 1rem;
 
           a {
             color: white;
